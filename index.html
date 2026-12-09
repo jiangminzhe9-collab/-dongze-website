@@ -97,9 +97,7 @@ main>section.section .button,main>section.section .pb100-open,main>section.secti
 .dz-book-sample-grid img{display:block;width:100%;height:auto;border:1px solid #d8d1c5;border-radius:8px;margin-bottom:4px}
 </style><style id="dz-hub-20261209">
 .dz-hub{background:#0d0a13;color:#fff}
-.dz-hub-hero{display:flex;align-items:center;min-height:clamp(240px,23vw,420px);padding:clamp(24px,5vw,90px);background:linear-gradient(90deg,#120e19 0%,#120e19b8 27%,transparent 65%),url('/assets/dongze-home-hero.webp') center/cover,#1a1024}
-.dz-hub-hero h1{font-size:clamp(3rem,10vw,8rem);font-style:italic;line-height:.9;margin:0;color:#fff}
-.dz-hub-hero p{margin:14px 0 0;color:#fff}
+.dz-hub-hero h1{font-style:italic;line-height:.9;margin:0;color:#fff}
 .dz-hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0 clamp(14px,2.5vw,42px) 12px}
 .dz-hub-card{display:flex;justify-content:space-between;align-items:end;gap:8px;min-height:150px;aspect-ratio:2.75;padding:14px;box-sizing:border-box;border:1px solid #bba8cf;border-radius:10px;color:#fff;text-decoration:none;background:linear-gradient(0deg,#100d17 1%,#140d1d60 85%),var(--card-art,none) center/cover,#251931}
 .dz-hub-card strong,.dz-hub-card small{display:block;line-height:1.2}
@@ -107,20 +105,27 @@ main>section.section .button,main>section.section .pb100-open,main>section.secti
 .dz-hub-card small{font-size:clamp(.9rem,1.25vw,1.2rem);margin-bottom:5px}
 .dz-hub-arrow{border:1px solid #eee4f7;border-radius:5px;padding:4px 8px;line-height:1;font-size:1.35rem}
 .dz-hub-card:hover,.dz-hub-card:focus-visible{border-color:#f0a9ff;outline:2px solid #f0a9ff;outline-offset:2px}
-.dz-hub-ip{--card-art:url('/assets/street-group-approved.webp')}
-.dz-hub-games{--card-art:url('/assets/office-alien-guard.webp')}
-.dz-hub-kumo-card{--card-art:url('/assets/dongze-home-kumo.webp')}
-.dz-hub-cards{--card-art:url('/assets/dongze-home-cards.webp')}
-.dz-hub-music{--card-art:url('/assets/dongze-home-envie.webp')}
-.dz-hub-store{--card-art:url('/assets/dongze-home-store.webp')}
+.dz-hub-ip{--card-art:url('/assets/dongze-home-ip.jpg')}
+.dz-hub-games{--card-art:url('/assets/dongze-home-games.jpg')}
+.dz-hub-kumo-card{--card-art:url('/assets/dongze-home-kumo.jpg')}
+.dz-hub-cards{--card-art:url('/assets/dongze-home-cards.jpg')}
+.dz-hub-music{--card-art:url('/assets/dongze-home-envie.jpg')}
+.dz-hub-store{--card-art:url('/assets/dongze-home-store.jpg')}
 .dz-hub-news{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;padding:13px clamp(14px,2.5vw,42px);border-block:1px solid #4d3b5a}
 .dz-hub-news a{color:inherit}
 @media(max-width:800px){.dz-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dz-hub-hero{background-position:center}}
 @media(max-width:460px){.dz-hub-grid{grid-template-columns:minmax(0,1fr)}.dz-hub-card{min-height:125px}}
+.dz-hub-hero{position:relative;display:flex;align-items:center;min-height:0;aspect-ratio:3;padding:0;overflow:hidden;background:#110b16}
+.dz-hub-hero img{display:block;width:100%;height:auto}
+.dz-hub-hero div{position:absolute;left:4%;top:50%;transform:translateY(-50%);text-shadow:0 3px 14px #000}
+.dz-hub-hero h1{font-size:clamp(1.8rem,7.6vw,7.6rem)}
+.dz-hub-hero p{font-size:clamp(.75rem,2vw,1.5rem);margin:8px 0 0}
+.dz-hub-card{background-position:center 38%}
+@media(max-width:460px){.dz-hub-hero{display:block;aspect-ratio:auto}.dz-hub-hero div{position:static;transform:none;padding:14px 16px}.dz-hub-hero p{margin:4px 0 0}}
 </style></head><body><a class="skip-link" href="#main-content" data-zh="跳到主要內容" data-en="Skip to content">跳到主要內容</a>
 <header><a class="brand-lockup" href="#home" aria-label="東澤文創 DONGZE 首頁"><span class="seal" aria-hidden="true"><img src="/assets/stamp-source.jpeg" alt=""></span><span class="wordmark">DONGZE<span>CULTURE & CREATIVITY</span></span></a><nav aria-label="主要導覽"><a href="#envie" data-zh="音樂娛樂" data-en="Music">音樂娛樂</a><a href="/characters/" data-zh="角色圖鑑" data-en="Character catalog">角色圖鑑</a><a href="#projects" data-zh="原創系列" data-en="Collections">原創系列</a><a href="/line-stickers/" data-href-zh="/line-stickers/" data-href-en="/line-stickers/?lang=en" data-zh="LINE 貼圖" data-en="LINE stickers">LINE 貼圖</a><a href="/christmas/" data-zh="聖誕賀卡" data-en="Christmas cards">聖誕賀卡</a><a href="#games-kumo" data-zh="遊戲與 Kumo" data-en="Games &amp; Kumo">遊戲與 Kumo</a><a href="/digital-cards/" data-href-zh="/digital-cards/" data-href-en="/digital-cards/en/" data-zh="卡牌訂購" data-en="Digital cards">卡牌訂購</a><a href="#tarot-guide" data-zh="塔羅牌" data-en="Tarot">塔羅牌</a><a href="/about/" data-zh="關於東澤" data-en="Our story">關於東澤</a><a href="#contact" data-zh="合作洽詢" data-en="Contact">合作洽詢</a></nav><button id="language" aria-label="Switch to English">EN</button></header>
 <main id="home"><section id="main-content" class="dz-hub" tabindex="-1">
-<div class="dz-hub-hero"><div><h1>DONGZE</h1><p data-zh="東澤文創" data-en="Culture &amp; Creativity">東澤文創</p></div></div>
+<div class="dz-hub-hero"><img src="/assets/dongze-home-hero.jpg" width="1900" height="633" fetchpriority="high" alt=""><div><h1>DONGZE</h1><p data-zh="東澤文創" data-en="Culture &amp; Creativity">東澤文創</p></div></div>
 <div class="dz-hub-grid"><a class="dz-hub-card dz-hub-ip" href="#projects"><span><small data-zh="原創角色 IP" data-en="Original character IP">原創角色 IP</small><strong>PAPERBAG CREW</strong></span><span class="dz-hub-arrow" aria-hidden="true">→</span></a>
 <a class="dz-hub-card dz-hub-kumo-card" href="#kumo-books"><span><small data-zh="繪本・漫畫・貼圖・周邊" data-en="Books, comics, stickers &amp; collectibles">繪本・漫畫・貼圖・周邊</small><strong>Mr. Kumo</strong></span><span class="dz-hub-arrow" aria-hidden="true">→</span></a>
 <a class="dz-hub-card dz-hub-games" href="#games-kumo"><span><small data-zh="遊戲娛樂館" data-en="Games &amp; interactive experiences">遊戲娛樂館</small><strong>DONGZE GAMES</strong></span><span class="dz-hub-arrow" aria-hidden="true">→</span></a>
